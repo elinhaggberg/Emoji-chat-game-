@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1, user-scalable=no" />
+<title>Emoji Chat</title>
+<meta name="theme-color" content="#FFC93C" />
+<meta name="description" content="A pretend-chat game using only emojis." />
+<link rel="manifest" href="manifest.json" />
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+<link rel="icon" href="icons/icon-192.png" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<meta name="apple-mobile-web-app-title" content="Emoji Chat" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="app-shell">
+
+  <!-- HOME SCREEN -->
+  <main id="home-screen" class="home-screen">
+    <div class="home-container">
+      <h1 class="home-title">Emoji Chat <span aria-hidden="true">💬</span></h1>
+      <div id="contacts-grid" class="contacts-grid"></div>
+    </div>
+  </main>
+
+  <!-- CHAT SCREEN -->
+  <section id="chat-screen" class="chat-screen" aria-hidden="true">
+    <header class="chat-header">
+      <button id="back-btn" class="back-btn" aria-label="Back to contacts">
+        <span aria-hidden="true">⬅️</span>
+      </button>
+      <div class="chat-header-avatar" id="chat-avatar" aria-hidden="true"></div>
+      <div class="chat-header-name" id="chat-name"></div>
+    </header>
+
+    <div id="messages" class="messages" role="log" aria-live="polite"></div>
+
+    <div id="typing-indicator" class="typing-indicator" hidden>
+      <span class="typing-avatar" id="typing-avatar" aria-hidden="true"></span>
+      <span class="typing-dots"><span></span><span></span><span></span></span>
+    </div>
+
+    <div class="composer">
+      <div class="composer-row">
+        <button id="backspace-btn" class="composer-btn" aria-label="Delete last emoji">⌫</button>
+        <input id="draft-input" class="draft-input" type="text" readonly inputmode="none"
+               placeholder="Tap emojis below…" aria-label="Message draft" />
+        <button id="send-btn" class="composer-btn send-btn" aria-label="Send message">
+          <svg class="send-icon" viewBox="0 0 576 512" aria-hidden="true"><path fill="currentColor" d="M536.4-26.3c9.8-3.5 20.6-1 28 6.3s9.8 18.2 6.3 28l-178 496.9c-5 13.9-18.1 23.1-32.8 23.1-14.2 0-27-8.6-32.3-21.7l-64.2-158c-4.5-11-2.5-23.6 5.2-32.6l94.5-112.4c5.1-6.1 4.7-15-.9-20.6s-14.6-6-20.6-.9L229.2 276.1c-9.1 7.6-21.6 9.6-32.6 5.2L38.1 216.8c-13.1-5.3-21.7-18.1-21.7-32.3 0-14.7 9.2-27.8 23.1-32.8l496.9-178z"/></svg>
+        </button>
+      </div>
+      <div class="keyboard-tabs" id="keyboard-tabs"></div>
+      <div class="keyboard-grid" id="keyboard-grid"></div>
+    </div>
+  </section>
+
+</div>
+<script src="app.js"></script>
+</body>
+</html>
