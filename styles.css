@@ -291,6 +291,12 @@ body {
 
 .send-btn {
   background: var(--yellow);
+  color: var(--ink);
+}
+
+.send-icon {
+  width: 18px;
+  height: 18px;
 }
 
 .keyboard-tabs {
