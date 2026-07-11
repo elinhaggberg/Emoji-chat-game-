@@ -41,6 +41,7 @@ body {
   align-items: center;
   justify-content: center;
   padding: 24px 16px;
+  padding-top: calc(env(safe-area-inset-top, 0px) + 42px);
 }
 
 .home-container {
@@ -207,6 +208,10 @@ body {
   gap: 8px;
   padding: 0 14px 8px;
   flex-shrink: 0;
+}
+
+.typing-indicator[hidden] {
+  display: none;
 }
 
 .typing-avatar {
